@@ -1,0 +1,7 @@
+Instalacao reproduzida em ambiente virtual temporario.
+Comando executado: python -m pip install -r requirements.txt
+Estado verificado apos instalacao:
+Name: cryptography
+Version: 51.0.0
+Name: pytest
+Version: 9.2.0

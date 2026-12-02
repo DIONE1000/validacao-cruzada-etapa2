@@ -1,0 +1,14 @@
+=== T08: interoperabilidade entre ferramentas ===
+Arquivo original compartilhado: declaracao_ficticia.txt (conteudo ficticio)
+Ferramenta do avaliador usada apenas para gerar os artefatos: DIONE1000/seguranca-grupo-01
+Commit da ferramenta do avaliador: 122efdeae650e7b8beb50cb5b4b4e81484480dfa
+Comando avaliador: python src/seguranca.py keygen <privada> <publica>
+Par de chaves Ed25519 salvo em '[CAMINHO TEMPORARIO OMITIDO]' e '[CAMINHO TEMPORARIO OMITIDO]'.
+codigo keygen avaliador: 0
+Comando avaliador: python src/seguranca.py sign declaracao_ficticia.txt <privada> <assinatura>
+Assinatura Ed25519 salva em '[CAMINHO TEMPORARIO OMITIDO]'.
+codigo sign avaliador: 0
+Tamanho assinatura: 64 bytes
+Comando avaliado: python seguranca.py verify declaracao_ficticia.txt <publica_avaliador> <assinatura_avaliador>
+RESULTADO: ASSINATURA VALIDA
+codigo verify avaliado: 0

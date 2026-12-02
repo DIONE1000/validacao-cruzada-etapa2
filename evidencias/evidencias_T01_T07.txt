@@ -1,0 +1,73 @@
+VALIDACAO CRUZADA | Etapa 2
+Data local: 2026-12-02 18:04:48 -04:00
+Repositorio avaliado: C:\Users\JHONE\validacao-cruzada-cripto
+Tag: v1.0-entrega | Commit: 0a86f4d5a01af284b988925382f07eead31729bf
+Python: Python 3.14.7
+Dependencias:
+
+Name: cryptography
+Version: 51.0.0
+Name: pytest
+Version: 9.2.0
+
+=== T01: execucao conforme README ===
+usage: seguranca [-h] COMANDO ...
+
+Integridade (SHA-256) e assinatura digital (Ed25519) de arquivos.
+
+positional arguments:
+  COMANDO
+    keygen    gera um par de chaves Ed25519 em PEM
+    hash      calcula o SHA-256 de um arquivo
+    check     compara o SHA-256 de um arquivo com um hash de referencia
+    sign      assina um arquivo com a chave privada
+    verify    verifica a assinatura de um arquivo com a chave publica
+
+options:
+  -h, --help  show this help message and exit
+codigo de saida: 0
+
+=== T02: SHA-256 independente para abc ===
+Get-FileHash independente: ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad
+ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad
+codigo de saida: 0
+Hash calculado:  ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad
+Hash referencia: ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad
+RESULTADO: OK - o hash corresponde � referencia.
+codigo de saida: 0
+
+=== T03: arquivo modificado apos hash ===
+Hash calculado:  e5047b803a9cbb62cec27da91c2e00c964519938780e024f77877c71cdd1bd14
+Hash referencia: ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad
+RESULTADO: DIVERGENTE - o hash NAO corresponde � referencia.
+codigo de saida: 1
+
+=== T04: gerar e validar formatos PEM Ed25519 ===
+Par de chaves Ed25519 gerado.
+  chave privada (PEM PKCS#8): [CAMINHO TEMPORARIO OMITIDO]
+  chave publica (PEM SubjectPublicKeyInfo): [CAMINHO TEMPORARIO OMITIDO]
+codigo de saida: 0
+privada PEM PKCS#8 Ed25519: True
+publica PEM SubjectPublicKeyInfo Ed25519: True
+cabecalho privada: -----BEGIN PRIVATE KEY-----
+cabecalho publica: -----BEGIN PUBLIC KEY-----
+validacao PEM exit code: 0
+
+=== T05: assinar e verificar original ===
+Assinatura Ed25519 (64 bytes) gravada em: [CAMINHO TEMPORARIO OMITIDO]
+codigo de saida: 0; tamanho assinatura: 64 bytes
+RESULTADO: ASSINATURA VALIDA
+codigo de saida: 0
+
+=== T06: alterar um byte apos assinatura ===
+RESULTADO: ASSINATURA INVALIDA
+codigo de saida: 1
+
+=== T07: verificar com outra chave publica ===
+Par de chaves Ed25519 gerado.
+  chave privada (PEM PKCS#8): [CAMINHO TEMPORARIO OMITIDO]
+  chave publica (PEM SubjectPublicKeyInfo): [CAMINHO TEMPORARIO OMITIDO]
+gerar segunda chave exit code: 0
+RESULTADO: ASSINATURA INVALIDA
+codigo de saida: 1
+

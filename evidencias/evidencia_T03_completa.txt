@@ -1,0 +1,13 @@
+=== T03 detalhado: hash com a ferramenta antes e depois ===
+Comando: python seguranca.py hash t03_procedimento.txt
+4d8558b22a59694a916c648878bfd50d3692b646702bbf87433e81fc7ff5731b
+codigo de saida: 0
+Comando: python seguranca.py hash t03_procedimento.txt (apos anexar byte X)
+41d4694785520fb6172fce13800826c28b0af8a0b188356e4a863843db1fbfd2
+codigo de saida: 0
+Referencia preservada (hash original): 4d8558b22a59694a916c648878bfd50d3692b646702bbf87433e81fc7ff5731b
+Comando: python seguranca.py check t03_procedimento.txt <hash_original>
+Hash calculado:  41d4694785520fb6172fce13800826c28b0af8a0b188356e4a863843db1fbfd2
+Hash referencia: 4d8558b22a59694a916c648878bfd50d3692b646702bbf87433e81fc7ff5731b
+RESULTADO: DIVERGENTE - o hash NAO corresponde � referencia.
+codigo de saida: 1

@@ -1,0 +1,4 @@
+Comando: python -m pytest -q -p no:cacheprovider tests
+......                                                                   [100%]
+6 passed in 12.38s
+codigo de saida: 0
