@@ -45,3 +45,6 @@ A versão avaliada atendeu aos requisitos verificados: cálculo e comparação d
 A classificação final é **Conforme**, pois todos os testes obrigatórios foram aprovados. Como limites técnicos documentados pelo projeto, a chave privada PEM não tem senha, e a aplicação não vincula a chave pública a uma identidade nem fornece certificado, revogação ou carimbo de tempo. Essas limitações não produziram falha nos cenários obrigatórios executados.
 
 O rascunho da Issue exigida pelo enunciado está em `RASCUNHO_ISSUE.md`; ele não foi publicado. Este pacote permanece local, conforme a orientação de não alterar projetos no GitHub.
+
+
+Atualização: a Issue foi publicada após a redação inicial deste relatório. Ela está disponível em https://github.com/2022006505-sketch/validacao-cruzada-cripto/issues/1. O repositório de entrega do Grupo 01, com relatório e evidências, está em https://github.com/DIONE1000/validacao-cruzada-etapa2.
